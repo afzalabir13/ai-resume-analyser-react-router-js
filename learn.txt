@@ -1,0 +1,26 @@
+npm create vite@latest .
+- Ignore files and continue
+- Ract router v7 - y
+- Init git
+___Webstorm___Jenie___Puter.com--Signup
+
+npm run dev
+
+in app folder we'll work
+
+npm install -D tw-animate-css
+npm install clsx taliwind-merge pdfjs-dist zustand
+
+download the assests from javascript-mastery(jsm) and copy them to public folder 
+
+overwrite app.css with the code of jsm
+
+create git-repo
+git Init
+git add .
+
+git commit -m 'first commit'
+git branch -M main
+git remote add origin <url of the git>
+
+git push -u origin main
